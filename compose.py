@@ -207,15 +207,15 @@ LEAD = {
     "tag": "LEAD STORY — MADRID",
     "headline": "SPAIN VOTES",
     "lede": ["Right wins a majority; Sánchez concedes",
-             "39m voters, 350 seats — PP to govern with Vox"],
+             "39M voters, 350 seats — PP to govern with Vox"],
     "img": "media-generation-flat-spain-hero-0-64c30fee-e2cd-4015-b394-f085c0e7eadf.png",
     "crop_y": 59,
 }
 
 PANELS = [
     {"region": "MIDDLE EAST", "color": (185, 28, 28),
-     "headline": "TANKERS ABLAZE IN HORMUZ",
-     "lede": "Two tankers hit by mines; one carried 2m barrels",
+     "headline": "THIRD TANKER HIT IN HORMUZ",
+     "lede": "Third tanker strikes mine; one carried 2M barrels",
      "img": "media-generation-flat-hormuz-0-cf30d1c4-1cd9-40fd-8186-0e741d12df52.png",
      "crop_y": 480},
     {"region": "ASIA-PACIFIC", "color": (15, 118, 110),
@@ -241,7 +241,6 @@ REGIONS = [
     ("MIDDLE EAST", (185, 28, 28), [
         ("Netanyahu offers Eisenkot PM rotation", "Unity talks open in Tel Aviv", "talks"),
         ("Saudi strikes Houthis; missiles downed", "Strikes answer attacks on Riyadh", "flame"),
-        ("Pakistan sends troops to Saudi Arabia", "Troops sent under defence pact", "helmet"),
         ("Two killed in Gaza despite ceasefire", "Strikes continue past Oct 10 truce", "alert"),
         ("Türkiye marks Palestine solidarity day", "Ministry reaffirms support for Palestinians", "flag"),
         ("UAE lifts clean-energy goal to 35%", "Target raised for 2031 power mix", "sun"),
@@ -255,12 +254,13 @@ REGIONS = [
     ("ASIA-PACIFIC", (15, 118, 110), [
         ("Afghan school blast kills 10 pupils", "110 wounded in Asadabad, Kunar", "flame"),
         ("Kamchatka quake: magnitude 6.2", "Tremor strikes Russia's far east", "volcano"),
-        ("Duterte ICC trial opens in The Hague", "Ex-president, 81, faces charges", "bank"),
+        ("US to quiz Nvidia on China chips", "Khanna to press CEO in hearings", "robot"),
         ("N. Koreans 'jailed for faith'", "Report: Christians spied on, beaten", "book"),
         ("Ex-Pak soldier declares uprising in PoK", "Jaish leads talks, reports say", "megaphone"),
         ("Bangladesh garment workers protest", "Unrest seen aiding Indian rivals", "factory"),
+        ("Pakistan sends troops to Saudi Arabia", "Troops sent under defence pact", "helmet"),
         ("Philippines hunts 'tricked' recruits", "About 30 citizens sought by Manila", "people"),
-        ("One killed before Hasina's return", "Violence ahead of Hasina's return", "crowd"),
+        ("Two killed before Hasina's return", "Violence ahead of Hasina's return", "crowd"),
     ]),
     ("AFRICA", (21, 128, 61), [
         ("Uganda starts Africa-first Ebola trial", "Trial targets the Bundibugyo strain", "flask"),
@@ -271,10 +271,10 @@ REGIONS = [
         ("UN: hunger to worsen in 16 hotspots", "Agencies warn of deepening crisis", "wheat"),
     ]),
     ("CULTURE", (192, 38, 211), [
-        ("Beach Boys' Mike Love dies at 85", "Singer, 85, co-founded the Beach Boys", "note"),
+        ("Hunger Games tops box office", "'Sunrise on the Reaping' leads weekend", "note"),
     ]),
     ("HEALTH", (217, 119, 6), [
-        ("WHO: measles fight falters, 'it is back'", "Alarm as cases climb worldwide", "virus"),
+        ("GLP-1 patients report vision loss", "Weight loss 'not worth the price'", "flask"),
     ]),
     ("AMERICAS", (124, 58, 237), [
         ("US cartel tip line angers Mexico", "Mexico calls DEA hotline 'interference'", "shield"),
@@ -283,11 +283,11 @@ REGIONS = [
         ("El Niño floods kill 34 in Ecuador", "Rains flood Peru and Ecuador coasts", "wave"),
     ]),
     ("ECONOMY", (55, 65, 81), [
-        ("Court rejects Argentina Sea Lion bid", "ITLOS votes 18–3; project goes ahead", "bank"),
-        ("Holiday online sales hit $82.5bn", "Spending climbs despite high inflation", "cart"),
-        ("Biggest US bank failure since 2024", "United Fidelity's 22 branches shut", "bank"),
-        ("US core PCE inflation hits 3-year high", "October core PCE at 3-year high", "chart"),
-        ("World Bank backs Uzbekistan with $800m", "Package to support Uzbek reforms", "bank"),
+        ("Record gold prices fuel disease", "Mining boom spreads illness", "chart"),
+        ("Black Friday online sales hit $13.1bn", "Record online spending despite inflation", "cart"),
+        ("Trump to tariff 60 partners", "Sweeping tariffs set to land", "chart"),
+        ("Fed set to hike in December", "Markets brace for December hike", "bank"),
+        ("Cyber Monday deals go live", "Sales start ahead of Monday", "cart"),
     ]),
     ("SCIENCE & TECH", (67, 56, 202), [
         ("NASA sends crop rig to space station", "Ohalo III flies on NG-25", "rocket"),
@@ -295,8 +295,8 @@ REGIONS = [
         ("Samsung readies first humanoid robot", "Electronics giant readies robot debut", "robot"),
     ]),
     ("SPORT", (22, 101, 52), [
-        ("Spain reach Davis Cup final, 2-0", "Spain into the Davis Cup final", "tennis"),
-        ("Man Utd slide on with 4-0 Brentford loss", "4-0 defeat at Old Trafford", "soccer"),
+        ("Italy beat Spain to win Davis Cup", "Fourth straight title for Italy", "tennis"),
+        ("Antonelli wins Qatar Grand Prix", "Wins in Doha as Russell falters", "flag"),
     ]),
 ]
 
@@ -315,7 +315,7 @@ TIMELINE = [
     (20.0, "Davis Cup final"),
 ]
 
-# every number traces to a story in this image: hero (39m voters), Hormuz panel (2m barrels),
+# every number traces to a story in this image: hero (39M voters), Hormuz panel (2M barrels),
 # Taiwan panel (Yunlin by 173), Ecuador grid story (34 dead).
 STATS = [
     ("39M", "Spaniards vote"),
