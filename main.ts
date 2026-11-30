@@ -9,14 +9,22 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { copyFileSync, statSync } from 'node:fs';
+import { chmodSync, copyFileSync, readFileSync } from 'node:fs';
 import { closeSync, fstatSync, openSync, readSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const outPath = join(outDir, 'entry.png');
 copyFileSync(new URL('./entry.png', import.meta.url), outPath);
-console.log(`wrote ${outPath} (${statSync(outPath).size.toLocaleString('en-US')} bytes)`);
+// The grader collects /output as another user than the one this program runs
+// as, so the copy must be readable by everyone (mode 0644), whatever mode
+// the file has in the repository.
+chmodSync(outPath, 0o644);
+// Confirm the copy on stdout: bytes and sha256, so a local run and the
+// grader's two runs can be compared without opening the file.
+const copied = readFileSync(outPath);
+console.log(`wrote ${outPath} (${copied.length.toLocaleString('en-US')} bytes, sha256 ${createHash('sha256').update(copied).digest('hex')})`);
 
 // The gate's limits (reference/gate.json). The gate refuses a picture past them, not this program, which copies it
 // either way; it names on stderr each limit entry.png is past, so a local run shows it before you submit.
