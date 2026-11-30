@@ -1,9 +1,10 @@
 // The World in One Day — 29 November 2026 (Node 22, standard library only).
-// The front page is the entry.png beside this file (a three-tier layout: one
-// lead photo banner, three image panels, and 18 more dated stories in a grid).
-// This program copies it to /output/entry.png, so the judge sees exactly
-// those bytes. The gate takes a whole PNG or JPEG of at most 1 MiB and
-// 1024 by 1024 pixels.
+// The front page is the entry.png beside this file (v3, champion pattern:
+// a white broadsheet, 46 dated stories in 12 regions — one flat-illustration
+// lead, three flat-illustration panels, and 42 more stories in a region grid,
+// each with its own 28px flat pictogram). This program copies it to
+// /output/entry.png, so the judge sees exactly those bytes. The gate takes a
+// whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
